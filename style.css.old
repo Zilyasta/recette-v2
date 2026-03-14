@@ -1,0 +1,217 @@
+/* La bible du HTML / CSS : https://developer.mozilla.org/fr/ */
+
+/*
+body{
+	margin:0;
+	font-family:Tahoma, Geneva, sans-serif;
+}
+
+#container{
+	width: 920px;
+	margin: 0 auto;
+	padding: 0 10px;
+}
+
+/* Header */
+
+/*
+h1 {
+	text-align: center;
+	color: #6b4b3e;
+}
+
+nav {
+	display: flex;
+	justify-content: center;
+}
+
+nav ul {
+	display: flex;
+	flex-direction: row;
+	list-style-type: none;
+	padding: 0;
+	margin: 0;
+}
+
+nav li {
+	margin: 0 15px;
+}
+
+nav a {
+	text-decoration: none;
+	outline: none;
+	color: #6b4b3e;
+	font-weight: bold;
+}
+
+/* Main */
+
+/*
+h2{
+	text-align:center;
+	color: #C49E85;
+	font-size: 40px;
+	
+}
+
+h3{
+	font-size:25px;
+	color: #C49E85;
+	text-align: center;
+}
+
+section{
+	padding:15px;
+}
+
+/*
+article h1 {
+	margin:0 0 10px 0;
+	font-size:20px;
+}
+
+/*
+article h3 {
+	color:cyan;
+}
+*/
+
+/*
+article li {
+	margin:15px;
+	font-size:16px;
+}
+
+article p a:link {
+	color:green;
+}
+
+article p a:visited {
+	color:red;
+}
+
+article p a:hover {
+	color:orange;
+}
+
+/* Footer */
+/*
+footer {
+	text-align:center ;
+	font-style:italic;
+	margin:10px 0 0 10px;
+	font-size:12px;
+}
+*/
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #fdf7f2;
+color: #333;
+}
+
+/* Header */
+
+header {
+background: #c49e85;
+color: white;
+text-align: center;
+padding: 20px 10px;
+}
+
+#header-recette-salee a {
+	text-decoration: none;
+	color: #fdf7f2;
+}
+
+h1 {
+margin: 0 0 10px 0;
+}
+
+nav {
+margin-top: 10px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 10px;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+nav ul {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+/* Main */
+
+#container {
+width: 90%;
+max-width: 800px;
+margin: 20px auto;
+background: white;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+text-align: center;
+color: #c49e85;
+}
+
+h3 {
+color: #8b6b57;
+margin-top: 20px;
+}
+
+/*
+img {
+display: block;
+width: 100%;
+max-width: 450px;
+margin: 15px auto;
+border-radius: 8px;
+}
+*/
+
+ul, ol {
+line-height: 1.6;
+}
+
+/* Figures */
+
+figure {
+  border: thin silver solid;
+  display: flex;
+  flex-flow: column;
+  padding: 5px;
+  max-width: 220px;
+  margin: auto;
+}
+
+img {
+  max-width: 220px;
+  max-height: 150px;
+}
+
+figcaption {
+  /*background-color: #222222;*/
+  color: black;
+  font: italic smaller sans-serif;
+  padding: 3px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+text-align: center;
+font-style: italic;
+}
